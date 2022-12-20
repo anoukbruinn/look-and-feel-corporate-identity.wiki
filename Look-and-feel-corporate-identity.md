@@ -26,4 +26,7 @@ De basis voor de pagina is hier te zien.
 
  <img width="1303" alt="Schermafbeelding 2022-12-19 om 11 53 25" src="https://user-images.githubusercontent.com/112856687/208409920-5461903b-0b68-403b-81be-ab9573ba422f.png">
 
-de html code voor het formulier is hier te zien
+## De html code voor het formulier 
+dat ik tot nu toe heb, is hieronder te zien.
+<img width="1303" alt="Schermafbeelding 2022-12-20 om 11 11 00" src="https://user-images.githubusercontent.com/112856687/208641660-ee57c3c6-cef5-4642-a125-01f80ad68644.png">
+## 
